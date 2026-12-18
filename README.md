@@ -2,9 +2,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=geller99&label=Profile%20views&color=0e75b6&style=flat" alt="geller99" /> </p>
 
-- 🔭 Currently building Redlineruns.com 
+- 🔭 Currently building https://Redlineruns.com 
 
-- 📝 DevRel Content -> https://devscribs.hashnode.dev/
+- 📝 Engineering Content -> https://devscribs.hashnode.dev/
 
 - 📫 Reach me -> Gellera800@gmail.com
 
