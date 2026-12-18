@@ -1,10 +1,8 @@
-<h3 align="center">Perfection is achieved, not when there is nothing more to add, but when there is nothing left to remove</h3>
+<h3 align="center">Kami</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=geller99&label=Profile%20views&color=0e75b6&style=flat" alt="geller99" /> </p>
 
-- 🔭 Currently building Open-Source UI component Lib -> https://github.com/YouGoDevs/Sexy-UI
-
-- 🤝 Building Community @ https://github.com/YouGoDevs
+- 🔭 Currently building Redlineruns.com 
 
 - 📝 DevRel Content -> https://devscribs.hashnode.dev/
 
