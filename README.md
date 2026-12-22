@@ -2,7 +2,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=geller99&label=Profile%20views&color=0e75b6&style=flat" alt="geller99" /> </p>
 
-- 🔭 Currently building https://Redlineruns.com 
+- 🔭 Currently building PocketAgents (a thousand AI agents in your pocket) && https://Redlineruns.com 
 
 - 📝 Engineering Content -> https://devscribs.hashnode.dev/
 
